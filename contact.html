@@ -1,0 +1,102 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact — Edimond Morara</title>
+    <meta name="description" content="Contact Edimond Morara to discuss software, ERP, and web development projects.">
+    <meta name="keywords" content="contact, email, portfolio, software development">
+    <meta name="author" content="Edimond Morara">
+    <meta name="theme-color" content="#101828">
+    <meta property="og:title" content="Contact — Edimond Morara">
+    <meta property="og:description" content="Get in touch with Edimond Morara for software, ERP systems, and web project opportunities.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://edmondmorara.com/contact.html">
+    <meta property="og:image" content="Edmond.jpg">
+    <link rel="canonical" href="https://edmondmorara.com/contact.html">
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="page-header">
+    <div class="header-row">
+        <a class="brand" href="index.html">
+            <img src="Edmond.jpg" alt="Edimond Morara" class="logo-small">
+            <div class="brand-text">
+                <span class="brand-name">Edimond Morara</span>
+                <span class="brand-subtitle">IT Expert · Software & ERP Systems</span>
+            </div>
+        </a>
+        <nav class="main-nav">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="about.html" class="nav-link">About</a>
+            <a href="projects.html" class="nav-link">Projects</a>
+            <a href="skills.html" class="nav-link">Skills</a>
+            <a href="cv.html" class="nav-link">CV</a>
+            <a href="contact.html" class="nav-link active">Contact</a>
+        </nav>
+        <button class="theme-toggle" type="button" aria-label="Toggle theme">🌙</button>
+    </div>
+</header>
+<main>
+    <section class="section">
+        <div class="section-header">
+            <h2>Contact</h2>
+            <p class="section-description">I am available for internships, junior software roles, freelance work, and collaborative IT projects.</p>
+        </div>
+        <div class="section-grid">
+            <aside class="details-card">
+                <h3>Let’s talk</h3>
+                <p>If you have a business requirement, product idea, or opportunity to collaborate, I would be glad to connect.</p>
+                <div class="details-list">
+                    <p><strong>Email:</strong> <a class="link-inline" href="mailto:moraraedimond16@gmail.com">moraraedimond16@gmail.com</a></p>
+                    <p><strong>Phone:</strong> <a class="link-inline" href="tel:+254769950622">+254 769 950 622</a></p>
+                    <p><strong>GitHub:</strong> <a class="link-inline" href="https://github.com/Eddy" target="_blank" rel="noreferrer">github.com/Eddy</a></p>
+                </div>
+                <div class="cv-block">
+                    <h3>Resume & certificate</h3>
+                    <div class="cv-actions">
+                        <a class="button primary" href="CURRICULUM VITAE.docx" target="_blank" rel="noreferrer">View CV</a>
+                        <a class="button secondary" href="CURRICULUM VITAE.docx" download>Download CV</a>
+                        <a class="button secondary" href="certificate.html">View Certificate</a>
+                    </div>
+                </div>
+            </aside>
+            <form class="details-card contact-form" id="contactForm" data-form-endpoint="https://formsubmit.co/ajax/moraraedimond16@gmail.com" action="https://formsubmit.co/ajax/moraraedimond16@gmail.com" method="post" autocomplete="on">
+                <div class="contact-form-intro">
+                    <span class="eyebrow">Direct contact</span>
+                    <h3>Write your message</h3>
+                    <p>Share your idea, question, or opportunity and I will get back to you soon.</p>
+                </div>
+                <input type="hidden" name="_subject" value="New message from portfolio contact form">
+                <input type="hidden" name="_captcha" value="false">
+                <input type="hidden" name="_template" value="table">
+                <input type="hidden" name="_next" value="https://edmondmorara.com/contact.html">
+                <label>
+                    Name
+                    <input type="text" name="name" aria-label="Your name" placeholder="Your name" required>
+                </label>
+                <label>
+                    Email
+                    <input type="email" name="email" aria-label="Your email" placeholder="you@example.com" required>
+                </label>
+                <label>
+                    Message
+                    <textarea name="message" rows="5" aria-label="Your message" placeholder="Tell me about your project..." required></textarea>
+                </label>
+                <button class="button primary" type="submit">Send Message</button>
+                <p class="form-status" id="formStatus" aria-live="polite"></p>
+                <p style="margin-top: 14px; color: var(--muted);">
+                    Prefer email directly? <a class="link-inline" href="mailto:moraraedimond16@gmail.com">Send me an email</a>
+                </p>
+            </form>
+        </div>
+    </section>
+</main>
+<footer class="site-footer">
+    <p>© <span id="year"></span> Edimond Morara.</p>
+</footer>
+<script src="script.js" defer></script>
+</body>
+</html>

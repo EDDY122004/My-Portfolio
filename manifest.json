@@ -1,0 +1,16 @@
+{
+  "name": "Edimond Morara Portfolio",
+  "short_name": "Edimond",
+  "start_url": "/index.html",
+  "display": "standalone",
+  "background_color": "#06101f",
+  "theme_color": "#0f172a",
+  "description": "Portfolio of Edimond Morara — IT expert building software, ERP systems, and responsive web experiences.",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://edmondmorara.com/sitemap.xml
+Host: edmondmorara.com
